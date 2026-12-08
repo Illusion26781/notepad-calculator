@@ -3,7 +3,7 @@ name: Deploy static content to Pages
 
 on:
   push:
-    branches: ["deployment"]
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./web/dist
+          path: ./web/static
 
       - id: deployment
         uses: actions/deploy-pages@v5
